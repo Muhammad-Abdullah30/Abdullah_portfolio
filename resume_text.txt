@@ -1,0 +1,179 @@
+--- PAGE 1 ---
+Muhammad Abdullah ♂phone0315-0544624
+♂phone0336-5024473 /githubhttps://github.com/Muhammad-Abdullah30
+/envel⌢pema4826295@gmail.com /linkedinhttps://www.linkedin.com/in/muhammad-abdullah2003/
+Educa tion
+• Air University , Islamabad 2022 - 2026 (expected)
+Bachelors in Software Engineering
+• Islamabad Model College For Boys, F-8/4, Islamabad 2019 - 2021
+Intermediate
+• Islamabad Model School For Boys, G-6/4, Islamabad 2017 - 2019
+Matric
+Work Experience
+• Averox pvt ltd. Jan 2026 – Present
+Intern (MERN) Islamabad, Pakistan
+– Work on flow testing
+– Identifying bugs of their Platform and fixing them
+• 10 Pearls shine intern Cohort 8
+Intern (MERN) Islamabad, Pakistan
+– work on Notes App usingReact, Express, MongoDB, andReactJS.
+– perform testing using Jest and mochaAI
+– generate SonarQube Quality test Report.
+• TMR Consulting (Microsoft Gold Tier Partner) July 2025 – August 2025
+Front-End Web Developer Islamabad, Pakistan
+– Work on interfaces usingHTML, CSS, JavaScript, andReactJS.
+– Implemented API integrations to dynamically fetch and display data, improving user interactivity and performance.
+– Understand how to manage state efficiently usingRedux, Redux Toolkit, and React Query for data fetching and
+caching.
+• Homstels (Student Housing Platform) May 2023 – July 2025
+Co-Founder & CTO Islamabad, Pakistan
+– Leading the technical development ofHomstels.com, a booking platform connecting students with verified hostels.
+– Built and optimized the website usingWordPresswith theHomey Themeand AIOSEO for on-page SEO.
+– Conducted regular site audits usingSEMRush, addressing issues to improve site health and performance.
+– Directed a remote team of interns, overseeing onboarding via ClickUp, task assignment, and workflow automation.
+– Managed partnerships and signed MOUs withTalent Base AIand The Golden Crustto expand offerings.
+• Cognorise Info Tech Pvt. Ltd. Dec 2023 – Jan 2024
+UI/UX Designer Islamabad, Pakistan
+– Designed various projects, ensuring alignment with client objectives and user needs.
+• TEAM 3 Digitals Pvt. Ltd. Aug 2023 – Nov 2023
+UI/UX Designer Islamabad, Pakistan
+– Worked on designing intuitive user interfaces for web and App platforms, improving user interaction and overall
+usability.
+– Collaborated with clients to understand their business needs and provided tailored design solutions.
+– Improved website accessibility and responsiveness to ensure smooth user experiences across devices.
+• 128 Technologies Pvt. Ltd. July 2023 – Aug 2023
+UI/UX Designer Islamabad, Pakistan
+– Created user-centric designs for web and mobile platforms, focusing on enhancing usability and functionality.
+– Collaborated with developers to ensure the implementation of design systems that maintain consistency and user
+experience.
+– Used Figma to create high-fidelity prototypes, conducting usability tests to iterate designs for optimal user satisfaction.
+• Zeekab Pvt. Ltd. Aug 2022 – Sep 2022
+Game Developer Islamabad, Pakistan
+– Developed game for Desktop, focusing on user experience and performance optimization.
+– Collaborated with cross-functional teams to ensure smooth project execution and timely delivery of game features.
+– Managedtheintegrationofgamemechanicsandoptimizedcodetoensureseamlessperformanceacrossmultipledevices.
+• AIM Scouts Islamabad 2020-2021
+Assistant Event Organizer Islamabad, Pakistan
+– Assisted in organizing and managing logistics for community events, ensuring smooth execution from planning to
+implementation.
+– Coordinated volunteers, managed schedules, and ensured all event requirements were met to create successful outcomes.
+
+--- PAGE 2 ---
+Projects
+• PayPalm Final Year Project
+Cardless Transaction system
+– Designed and developedPayPalm, apayment processing systemaimed at simplifying online transactions and ensuring
+secure digital payments.
+– Completed theSoftware Requirement Specification (SRS)document and currently working on theDesign Document
+and Mobile Applicationusing Expo, ReactNative.
+– Created a CHatbot using LLM
+– integrate Stripe for online payment handling
+– integrate hardware scanner for transactions.
+• Tile sanitary POS System Freelance Project
+Management System Web Based
+– Designed and developed a management system that Manage inventory, transactions, employees,sales, purchase and
+Branches etc.
+– it contains a role-based access controller.
+– it is an offline-online system (offline first).built usingpostgresql,ReactVite,PWA
+• PowerCables POS system Freelance Project
+Management System Desktop Based
+– Designed and developed a management system that Manage inventory, transactions, employees,sales, purchase and
+Branches etc usingsqlite,Python Pyside6.
+• RedUnity.Org Welfare Project
+Working on a Blood donation Platform
+– Developed RedUnity.org, a web-basedblood donation platformconnecting donors and seekers for verified blood re-
+quests.
+– Built the front-end usingHTML, CSS, and JavaScript, and implemented the back-end inPHP with SQL database
+integration for donor and request management.
+• Space Shooter Game (C++) University Project
+Worked on a space shooter project usingC++ and graphics.h
+– Developed a space shooter game usingC++, implementing various graphics and interactive gameplay features.
+– Utilized thegraphics.h library to create custom game visuals and animations.
+• E-commerce Website (HTML & CSS) University Project
+Developed a front-ende-commerce website using HTML and CSS
+– Designed and implemented a user-friendly, responsive front-end for an e-commerce website.
+– Focused on creating a smooth user experience with clear navigation and a modern, professional design.
+• SRS Documentation for Online Marketplace University Project
+Created anSRS (Software Requirements Specification) documentation for an online marketplace
+– Documented the functional and non-functional requirements for an online marketplace system.
+– Outlined system architecture, use cases, and detailed requirements to guide development.
+• Blood Pulse Connect - Design Process University Project
+Complete Design Process ofBlood Pulse Connect from need finding to high-fidelity prototypes
+– Led the complete design process ofBlood Pulse Connect, focusing on creating intuitive user experiences for the mobile
+app.
+– Designed user journey and created personas, sketches, low-fi wireframes, and high-fi prototypes to visualize the app’s
+features and interface.
+– Emphasized research, usability testing, and iteration to meet user needs effectively.
+• Software Design and Architecture - Blood Pulse Connect University Project
+Followed software design and architecture principles forBlood Pulse Connect
+– Applied software design and architecture principles, ensuring a scalable and maintainable structure forBlood Pulse
+Connect.
+– Collaborated with the team to define the app’s system architecture and ensure alignment with the project goals.
+• Transport Portal System (Java) University Project
+Developed a Java Transport Portal System using SQL queries
+
+--- PAGE 3 ---
+– Created a transport portal system in Java, with a back-end powered bySQL queries to manage transportation data.
+– Implemented features like route management, booking, etc., for the transport system.
+• Website Development using MERN Stack University Project
+Developed a website using theMERN Stack (MongoDB, Express, React, Node.js)
+– Created a website using theMERN stackbased on UI provided by the instructor.
+– Implemented MongoDB for database management and performed CRUD operations to interact with the website’s
+data.
+• Ball Roller Game (C# in Unity) University Project
+Developed a Ball Roller Game using C# in Unity
+– Developed an interactiveBall Rollergame usingC# and Unity, focusing on physics-based movement.
+– Designed the game mechanics, environment using Assets, and user interface to create an engaging experience.
+• Business Plan for Fix Kro University Project
+Developed a business plan for the projectFix Kro
+– Developed a comprehensive business plan forFix Kro, a handyman services platform in Pakistan.
+– Outlined market research, financial projections, and a strategy to position the company as a leader in the handyman
+services industry.
+Other Experiences
+• PGDC Conference University Event
+Managed and organized thePGDC Conference, with a workshop on VR Gaming
+– Organized thePGDC Conference, focusing on Professional Computer Games Development.
+– Conducted a workshop onVirtual Reality (VR) Gamingas part of the conference.
+– Introduced participants to VR gaming concepts, technologies, and applications in modern gaming.
+• Deputy Head, UI/UX Competition at AirTech University Event
+Deputy Head of UI/UX Competition at AirTech
+– Assisted in organizing and managing theUI/UX competitionas part of AirTech.
+– Oversaw the smooth execution of the event, including coordination with participants and judges.
+– Helped in ensuring the competition ran on time and met its objectives.
+• Event Head, Startup Championship at Air Nexus 2024 University Event
+Event Head for the Startup Championship at Air Nexus 2024
+– Led the organization of theStartup Championshipduring Air Nexus 2024.
+– Coordinated with startups, judges, and other stakeholders to ensure the event’s success.
+– Oversaw logistics, marketing, and participant engagement.
+• Workshop on Database and Frontend Development in Java University Event
+Delivered a workshop onDatabase and Frontend Development in Java at Bahria University H-11
+– Conducted a workshop focused onDatabase managementand Frontend development using Java.
+– Covered key topics such as Java database connectivity (JDBC), CRUD operations, and designing responsive UIs.
+– Engaged students with hands-on demonstrations and coding exercises.
+• Executive Member, Air University Software Engineering Society University Position
+Executive Member of Air University Software Engineering Society (2023-2024)
+– Collaborated with the society’s team to organize events, workshops, and tech talks for Software Engineering students.
+– Contributed to the planning and execution of society activities aimed at enhancing learning and networking.
+• Campus Director, Zindigi Prize at Air University University Position
+Campus Director of Zindigi Prize at Air University (2024-2025)
+– Directing the Zindigi Prize campus chapter at Air University for the 2024-2025 academic year.
+– Coordinating with national organizers to facilitate the competition at the campus level.
+– Managing outreach, participant registration, and the smooth operation of the competition events.
+Technical Skills and Interests
+Technical SkillsMERN stack, UI/UX Design (Figma), Mobile App Development (React Native, Expo), Game
+Development (C#, Unity), Database Management (MS Access,MySQL, MongoDB, PostgreSQL, Sqlite, Firebase)
+Desktop Development (Java)
+Soft Skills: Problem Solving, Communication, Time Management, Leadership, Critical Thinking
+Field of Interest: Development,and AI
+
+--- PAGE 4 ---
+Other Cer tifica tions
+• Operating System, Coursera
+• Generative AI Overview for Project Managers,PMI
+• Seven AI Project Patterns,PMI
+• English Typing [50wpm], Staff Welfare Organization,Islamabad, Completed January,22
+• Unity Game Development, Hazza Institute Of Technology,Islamabad, Completed 2022
+• Talking to AI Prompt Engineering for Project Managers ,PMI
+• Six Sigma,Coursera
+• NSCT Score 73 out of 100 98.5 Percentile
+
