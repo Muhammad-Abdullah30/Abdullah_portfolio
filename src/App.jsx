@@ -595,7 +595,7 @@ function App() {
               Developer · Tech Leader
             </h2>
             <p className="hero-description">
-              A 7th-semester Software Engineering student at Air University. I specialize in turning ideas into scalable, high-performance, and user-first digital experiences. Experienced in MERN, React Native, Figma, and offline-first enterprise applications.
+              A Software Engineer from Air University. I specialize in turning ideas into scalable, high-performance, and user-first digital experiences. Experienced in MERN, React Native, Figma, and offline-first enterprise applications.
             </p>
             <div className="hero-cta">
               <a href="#projects" className="btn btn-primary" onClick={(e) => { e.preventDefault(); handleNavClick('projects') }}>
